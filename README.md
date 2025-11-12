@@ -1,1 +1,0 @@
-# techfini-animations
