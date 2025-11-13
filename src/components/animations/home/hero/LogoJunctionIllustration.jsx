@@ -88,7 +88,7 @@ export default function LogoJunctionIllustration() {
             viewBox="0 0 406 150" 
             fill="none" 
             xmlns="http://www.w3.org/2000/svg"
-            className="z-10 mx-auto mt-12"
+            className="z-10 left-[503px] top-[236px] absolute"
             ref={svgRef}
         >
 

@@ -106,7 +106,7 @@ export default function CardStackIllustration({
       width={width}
       height={height}
       viewBox="0 0 507 275"
-      className="absolute z-1 top-64 left-1/2 -translate-x-1/2"
+      className="absolute z-1 top-[310px] left-[179px]"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
       role="img"
