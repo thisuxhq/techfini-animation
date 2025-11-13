@@ -9,10 +9,10 @@ function App() {
   
 
   return (
-    <div id='page' className='min-h-screen h-auto flex flex-col'>
+    <div id='page' className='min-h-screen w-screen overflow-clip h-auto flex flex-col'>
       <div id='hero-section' className='w-full flex flex-col relative'>
         {/* Hero Section illustration */}
-        <div className='w-full relative'>
+        <div className='w-full relative scale-[calc(34%)] md:scale-50 lg:scale-100'>
 
           {/* Illustration components */}
           <div className='relative z-10 w-[1370px] h-[586px] left-[calc(51.25vw)] -translate-x-1/2 top-[337px]'>
